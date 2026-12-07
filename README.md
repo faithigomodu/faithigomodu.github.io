@@ -1,6 +1,6 @@
 # Jr.Bioinformatician 
 
-#### Technical Skills: 
+#### Technical Skills: R, Python, 
 
 ## Education 
 - B.S., Biology | Utah Tech University (_August 2015_)
