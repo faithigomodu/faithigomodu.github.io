@@ -6,6 +6,7 @@
 ##### Technical Skills: R, Python, 
 
 ## Education 
+- M.S., Biotechnology - Bioinformatics | University of Maryland Global Campus (_June 2027_)
 - B.S., Biology | Utah Tech University (_August 2015_)
 - A.S., Mathematics | Manchester Community College (_August 2019_)
   
