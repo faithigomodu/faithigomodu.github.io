@@ -7,6 +7,11 @@
 - A.S., Mathematics | Manchester Community College (_August 2019_)
   
 ### Projects 
+- 1
+- 2
+- 3
+
+### Seminar 
 
 
 
