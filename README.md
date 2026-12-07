@@ -21,7 +21,7 @@
 ## Relevant Work Experience 
 Freelance Scientific Communicator | (_December 2026 - Present_)
 Topics: 
--a. 
--b. 
--c. 
+- a. 
+- b. 
+- c. 
 -   Site: 
