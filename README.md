@@ -1,18 +1,21 @@
 # Jr.Bioinformatician 
 
-#### Technical Skills: R, Python, 
+### About Me
+
+
+##### Technical Skills: R, Python, 
 
 ## Education 
 - B.S., Biology | Utah Tech University (_August 2015_)
 - A.S., Mathematics | Manchester Community College (_August 2019_)
   
-### Projects 
+## Projects 
 - 1
 - 2
 - 3
 
-### Seminar 
+## Seminar 
 
 
 
-### Relevant Work Experience 
+## Relevant Work Experience 
