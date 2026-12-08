@@ -1,7 +1,7 @@
 # Jr.Bioinformatician 
 
 ### About Me
-Quantitative biologist and aspiring Bioinformatician with a strong foundation in biology, mathematics and computational workflows. Expired in Java, R, Python and statistical modeling.  
+Quantitative biologist and aspiring Bioinformatician with a strong foundation in biology, mathematics and computational workflows. Experienced in Java, R, Python and statistical modeling.  
 
 
 
