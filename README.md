@@ -3,7 +3,7 @@
 ### About Me
 Quantitative biologist and aspiring Bioinformatician with a strong foundation in biology, mathematics and computational workflows. Expired in Java, R, Python and statistical modeling.  
 
-##### Technical Skills: R, Python, 
+
 
 ## Education 
 - M.S., Biotechnology - Bioinformatics | University of Maryland Global Campus (_ Expected June 2027_)
