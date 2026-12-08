@@ -25,6 +25,8 @@ Freelance Scientific Communicator | (_December 2026 - Present_)
 
 ## Seminar 
 
+## Certification 
+
 ## Competition
 
 
