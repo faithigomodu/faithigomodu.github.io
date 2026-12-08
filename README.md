@@ -15,13 +15,16 @@
 - 2
 - 3
 
-## Seminar 
-
-
 
 ## Relevant Work Experience 
 Freelance Scientific Communicator | (_December 2026 - Present_)
 - a. 
 - b. 
 - c. 
--   Site: 
+-   Site:
+
+## Seminar 
+
+## Competition
+
+
