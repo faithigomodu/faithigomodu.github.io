@@ -24,10 +24,10 @@ Freelance Scientific Communicator | (_December 2026 - Present_)
 - c. 
 -   Site:
 
-## Seminar 
 
 ## Certification 
 
 ## Competition
 
 
+## Volunteer  
