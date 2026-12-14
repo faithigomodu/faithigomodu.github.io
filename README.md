@@ -18,13 +18,13 @@ Quantitative biologist and aspiring Bioinformatician with a strong foundation in
 
 
 ## Relevant Work Experience 
-##### Freelance Scientific Communicator | (_December 2026 - Present_)
+##### Freelance Scientific Communicator At Craft-Helix  | (_December 2026 - Present_)
 - a. 
 - b. 
 - c. 
 -   Site:
   
-##### Quality Assurance Technician | (_April 2016 - January 2020_)
+##### Quality Assurance Technician At DEKA R&D | (_April 2016 - January 2020_)
 
 ## Certification 
 - Google Data Analytics Professional Certificate (_2023_)
