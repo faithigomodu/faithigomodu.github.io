@@ -18,16 +18,18 @@ Quantitative biologist and aspiring Bioinformatician with a strong foundation in
 
 
 ## Relevant Work Experience 
-Freelance Scientific Communicator | (_December 2026 - Present_)
+________________________________________________________________________________________________________________________________________________________________________________________________________
+##### Freelance Scientific Communicator | (_December 2026 - Present_)
 - a. 
 - b. 
 - c. 
 -   Site:
-
+  
+##### Quality Assurance Technician | (_April 2016 - January 2020_)
 
 ## Certification 
+- Google Data Analytics Professional Certificate (_2023_)
 
-## Competition
-
+## Awards
 
 ## Volunteer  
