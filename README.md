@@ -29,6 +29,10 @@ Experienced quality assurance technician with over six years of customer facing 
 ## Certification 
 - Google Data Analytics Professional Certificate (_2023_)
 
-## Awards
+## Awards / Honors 
+- Dr. George M. Strout Engineering Technology Scholarship  
+    Issued by Community College System of New Hampshire  · May 2018
+- NASA Space Grant Scholarship
+    Issued by Community College System of New Hampshire · Oct 2017
 
 ## Volunteer  
