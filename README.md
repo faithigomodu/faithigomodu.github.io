@@ -18,7 +18,6 @@ Quantitative biologist and aspiring Bioinformatician with a strong foundation in
 
 
 ## Relevant Work Experience 
-________________________________________________________________________________________________________________________________________________________________________________________________________
 ##### Freelance Scientific Communicator | (_December 2026 - Present_)
 - a. 
 - b. 
