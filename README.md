@@ -16,13 +16,11 @@ Experienced quality assurance technician with over six years of customer facing 
 - 2
 - 3
 
-
 ## Relevant Work Experience 
 ##### Freelance Scientific Communicator At Craft-Helix  | (_December 2026 - Present_)
 - a. 
 - b. 
-- c. 
--   Site:
+- c.
   
 ##### Quality Assurance Technician At DEKA R&D | (_April 2016 - January 2020_)
 
