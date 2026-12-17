@@ -12,7 +12,7 @@ Experienced quality assurance technician with over six years of customer facing 
 - A.S., Mathematics | Manchester Community College (_August 2019_)
   
 ## Projects 
-- 1
+- DBHX
 - 2
 - 3
 
