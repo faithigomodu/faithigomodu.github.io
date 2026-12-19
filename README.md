@@ -12,9 +12,15 @@ Experienced quality assurance technician with over six years of customer facing 
 - A.S., Mathematics | Manchester Community College (_August 2019_)
 
 ## Technical Skills
-- Languages: Python, R, Java, Linux/Bash, SQL 
+- Languages: Python, R, Java, Linux/Bash, SQL
+
 - Bioinformatics Tools: BLAST, SPAdes, Prokka, Barrnap, FastQC, QUAST, Prodigal, Samtools, Bamtools.
-- IDE & Pipeline: Git/GitHub, Jupyter Lab, IntelliJ, PyCharm, RStudio
+
+- Development & Analysis: Git/GitHub, Jupyter Lab, IntelliJ, PyCharm, RStudio.
+
+- Regulatory & QA: ISO 13485, GLP (Good Laboratory Practice), CAPA, 510(k) Premarket Approval, Troubleshooting.
+
+
  ## Soft  Skills 
  
 ## Projects 
