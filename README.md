@@ -28,7 +28,8 @@ Experienced quality assurance technician with over six years of customer facing 
 - b. 
 - c.
   
-##### Quality Assurance Technician At DEKA R&D | (_April 2016 - January 2020_)
+##### Quality Assurance Technician 
+###### DEKA Research and Development, Manchester, NH  | (_April 2016 - January 2020_)
 - Data Analysis: Conducted quantitative analysis on infusion pump delivery data within a GLP laboratory, utilizing Excel and proprietary software to ensure compliance with ISO 13485 standards.
 - Cross-Functional Collaboration: Partnered with software, mechanical, and systems engineers to troubleshoot hardware/software interfaces, directly contributing to a successful FDA 510(k) premarket approval.
 - Project Management: Managed concurrent testing cycles by designing and configuring laboratory apparatus, ensuring 100% adherence to rigorous testing procedures and timeline. 
