@@ -15,7 +15,6 @@ Experienced quality assurance technician with over six years of customer facing 
 - Languages: Python, R, Java, Linux/Bash, SQL 
 - Bioinformatics Tools: BLAST, SPAdes, Prokka, Barrnap, FastQC, QUAST, Prodigal, Samtools, Bamtools.
 - IDE & Pipeline: Git/GitHub, Jupyter Lab, IntelliJ, PyCharm, RStudio
--  
  ## Soft  Skills 
  
 ## Projects 
