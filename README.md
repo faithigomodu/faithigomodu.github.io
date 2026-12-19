@@ -10,6 +10,12 @@ Experienced quality assurance technician with over six years of customer facing 
   -  Relevant Coursework: Advance Bioinformatics, Data Structures and Algorithm, Relational Database Systems, System Level Approaches in Bioinformatics  
 - B.S., Biology | Utah Tech University (_August 2015_)
 - A.S., Mathematics | Manchester Community College (_August 2019_)
+
+## Technical Skills
+- Languages: Python, R, Java, Linux/Bash, SQL 
+- Bioinformatics Tools: BLAST, SPAdes, Prokka, Barrnap, FastQC, QUAST, Prodigal, Samtools, Bamtools.
+- IDE & Pipeline: Git/GitHub, Jupyter Lab, IntelliJ, PyCharm, RStudio  
+- Cloud: Azure
   
 ## Projects 
 - DBHX
