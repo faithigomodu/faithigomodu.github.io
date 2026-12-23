@@ -1,7 +1,7 @@
 # Aspiring Jr. Bioinformatician 
 
 ### About Me
-Experienced quality assurance technician with over six years of customer facing roles and a recent graduate student with a strong foundation in biology, mathematics and computational workflows. Experienced in Java, R, Python and statistical modeling.  
+Recent graduate student in Biotechnology-Bioinformatics with about four years of experience as a quality assurance technician In biomedical engineering industry. With a solid foundation in computational workflow, programming, and statistical modeling. Coupled with over four years of customer service in sales. Transitioning into biomedical/biotechnology , hospital, and government industry as an experienced problem solver.   
 
 
 
@@ -18,7 +18,8 @@ Experienced quality assurance technician with over six years of customer facing 
 - Regulatory & QA: ISO 13485, GLP (Good Laboratory Practice), CAPA, 510(k) Premarket Approval, Troubleshooting.
 
 
- ## Soft  Skills 
+## Soft  Skills 
+- Team work
  
 ## Projects 
 - DBHX
@@ -26,7 +27,7 @@ Experienced quality assurance technician with over six years of customer facing 
 - 3
 
 ## Relevant Work Experience 
-##### Freelance Scientific Communicator At Craft-Helix  | (_December 2026 - Present_)
+##### Freelance Scientific Communicator | Craft-Helix, Leesburg, VA  | (_December 2026 - Present_)
 - a. 
 - b. 
 - c.
